@@ -9,7 +9,9 @@ function ProjectCard({ project }: { project: Project }) {
       <div className="flex items-start gap-4">
         <Icon aria-hidden className="mt-0.5 shrink-0 text-2xl text-accent" />
         <div className="flex-1">
-          <h3 className="font-serif text-xl font-medium text-ink">{project.name}</h3>
+          <h3
+            className={`font-serif font-medium text-ink ${project.featured ? "text-2xl" : "text-xl"}`}
+          >{project.name}</h3>
           <p className="mt-1 text-sm leading-relaxed text-muted">{project.description}</p>
         </div>
         {project.href && (
@@ -30,7 +32,7 @@ function ProjectCard({ project }: { project: Project }) {
     </>
   )
 
-  const card = "rounded-xl border border-line bg-white/40 p-5"
+  const card = `rounded-xl border border-line bg-white/40 p-5 ${project.featured ? "md:col-span-2" : ""}`
 
   return project.href ? (
     <a

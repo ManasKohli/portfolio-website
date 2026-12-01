@@ -1,5 +1,5 @@
 import type { IconType } from "react-icons"
-import { LuChartSpline, LuGamepad2, LuUtensils } from "react-icons/lu"
+import { LuChartSpline, LuGamepad2, LuJoystick, LuUtensils } from "react-icons/lu"
 import { PiFlagCheckered } from "react-icons/pi"
 import uoftLogo from "./assets/uoft.png"
 import quantifiReport from "./assets/quantifi-2026.pdf"
@@ -41,6 +41,7 @@ export type Project = {
   tags: string[]
   icon: IconType
   href?: string           // card links here (GitHub / live demo) when set
+  featured?: boolean      // spans the full grid width on desktop
 }
 
 export type Competition = {
@@ -99,6 +100,15 @@ export const projects: Project[] = [
     tags: ["Next.js", "FastAPI", "PostgreSQL", "GCP"],
     icon: LuGamepad2,
     href: "https://www.uoftkrillion.io/",
+    featured: true,
+  },
+  {
+    name: "McGill Krillion",
+    description:
+      "McGill edition of the Krillion trivia game, with over 1,000 players. Next.js frontend and Dockerized FastAPI backend on Supabase, deployed via Cloud Run.",
+    tags: ["Next.js", "FastAPI", "Supabase", "Docker", "GCP"],
+    icon: LuJoystick,
+    href: "https://mcgillkrillion.io/",
   },
   {
     name: "F1 Strategist",
