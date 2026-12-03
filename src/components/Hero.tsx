@@ -25,8 +25,8 @@ export function Hero() {
         </h1>
 
         <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">
-          Computer Science student specializing in backend development and DevOps,
-          with a growing interest in quantitative finance.
+          I build backend systems and the cloud infrastructure that runs them, 
+          with a growing interest in quantitative finance
         </p>
 
         <div className="mt-8 flex flex-wrap gap-x-8 gap-y-4">
