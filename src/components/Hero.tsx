@@ -1,5 +1,4 @@
 import { FiGithub, FiLinkedin, FiMail, FiArrowUpRight } from "react-icons/fi"
-import { ResumeCard } from "./ResumeCard"
 import type { HeroLink } from "../data"
 import { Section } from "./Section"
 
@@ -13,7 +12,7 @@ export function Hero() {
   return (
     <Section
       id="about"
-      className="grid items-center gap-12 pt-16 pb-14 md:grid-cols-[1fr_auto] md:pt-20"
+      className="flex flex-col pt-16 pb-14 md:pt-20"
     >
       <div className="flex flex-col">
         <p className="font-mono text-xs tracking-[0.2em] text-ink/80 uppercase">
@@ -49,8 +48,6 @@ export function Hero() {
           })}
         </div>
       </div>
-
-      <ResumeCard />
     </Section>
   )
 }
